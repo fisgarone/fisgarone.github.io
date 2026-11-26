@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="pt-BR"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Termos de Uso — FisgarOne ERP</title><meta name="description" content="Termos de Uso do FisgarOne (versão 1.0): período gratuito, obrigações, proteção de dados e foro."><link rel="canonical" href="https://fisgarone.com.br/termos"><meta name="robots" content="index, follow"><meta name="theme-color" content="#070D1B"><link rel="icon" type="image/png" href="/favicon.png"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:site_name" content="FisgarOne ERP"><meta property="og:title" content="Termos de Uso — FisgarOne ERP"><meta property="og:description" content="Termos de Uso do FisgarOne (versão 1.0): período gratuito, obrigações, proteção de dados e foro."><meta property="og:url" content="https://fisgarone.com.br/termos"><meta property="og:image" content="https://fisgarone.com.br/og-fisgarone.png"><meta property="og:locale" content="pt_BR"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Termos de Uso — FisgarOne ERP"><meta name="twitter:description" content="Termos de Uso do FisgarOne (versão 1.0): período gratuito, obrigações, proteção de dados e foro."><meta name="twitter:image" content="https://fisgarone.com.br/og-fisgarone.png"><script>
+    // Tema: ESCURO é o padrão da marca (decisão Mota 10/07 — "não abra tela branca").
+    // Aplicado antes do paint pra evitar flash de tela clara.
+    (function () {
+      var pref = localStorage.getItem('tema-fisgarone') || 'dark';
+      document.documentElement.dataset.theme = pref;
+    })();
+  </script><link rel="stylesheet" href="/_astro/index.C3GGLjAp.css"></head> <body>  <header> <div class="nav"> <a href="/" aria-label="FisgarOne ERP — início" class="brand"> <svg class="brand-icon" viewBox="0 0 64 64" role="img" aria-hidden="true" width="30" height="30"> <defs> <linearGradient id="rod-hdr" x1="0%" y1="100%" x2="100%" y2="0%"> <stop offset="0%" stop-color="#1e40af"></stop> <stop offset="55%" stop-color="#2563eb"></stop> <stop offset="100%" stop-color="#06b6d4"></stop> </linearGradient> <linearGradient id="hook-hdr" x1="0%" y1="0%" x2="0%" y2="100%"> <stop offset="0%" stop-color="#fbbf24"></stop> <stop offset="100%" stop-color="#f59e0b"></stop> </linearGradient> </defs> <path d="M 8 54 Q 24 8 56 16" fill="none" stroke="url(#rod-hdr)" stroke-width="9" stroke-linecap="round"></path> <path d="M 55 17 Q 50 38 52 48" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"></path> <path d="M 52 48 Q 56 56 49 56 Q 44 56 44 50" fill="none" stroke="url(#hook-hdr)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path> <circle cx="44" cy="50" r="2.2" fill="url(#hook-hdr)"></circle> </svg> <span class="brand-text" style="font-size:19px">
+Fisgar<span class="one">One</span><span class="erp-badge">ERP</span> </span> </a> <nav class="nav-links"> <a href="/#pilares">Como funciona</a> <a href="/#calculadora">Calculadora grátis</a> <a href="/#faq">Perguntas</a> <button id="tema" aria-label="Alternar tema claro/escuro" type="button">🌙</button> <a class="btn" href="https://erp.fisgarone.com.br/pre-lancamento">Quero 90 dias grátis</a> </nav> </div> </header> <script>
+  (function () {
+    var btn = document.getElementById('tema');
+    function refletirIcone(t) {
+      btn.textContent = t === 'light' ? '🌙' : '☀️';
+    }
+    refletirIcone(document.documentElement.dataset.theme || 'dark');
+    btn.addEventListener('click', function () {
+      var atual = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = atual;
+      localStorage.setItem('tema-fisgarone', atual);
+      refletirIcone(atual);
+    });
+  })();
+</script> <main class="pagina-simples"> <h1 id="fisgarone--termos-de-uso">FisgarOne — Termos de Uso</h1>
+<p>Versão 1.0 — 25/11/2026</p>
+<h2 id="1-partes-objeto-e-aceite">1. Partes, objeto e aceite</h2>
+<p>Estes Termos regem o uso do FisgarOne, sistema de gestão (ERP) para vendedores de marketplaces, fornecido pela FISGAR TECNOLOGIA DIGITAL LTDA, CNPJ 27.380.330/0001-06 (“FisgarOne”).</p>
+<ul>
+<li><strong>Vendedor:</strong> a empresa que contrata o FisgarOne e conecta suas lojas (TikTok Shop, Shopee, Mercado Livre e outras).</li>
+<li><strong>Objeto:</strong> centralizar pedidos, estoque, expedição, emissão de nota fiscal e indicadores das lojas do vendedor.</li>
+<li><strong>Aceite:</strong> ao criar a conta ou conectar uma loja, o vendedor declara ter lido e aceitado estes Termos e a <a href="/privacidade">Política de Privacidade</a>, e que tem poderes para representar a empresa.</li>
+</ul>
+<h2 id="2-período-gratuito-e-cobrança">2. Período gratuito e cobrança</h2>
+<p>Os primeiros 90 dias de uso são gratuitos, contados da criação da conta.</p>
+<ul>
+<li><strong>Antes do fim do período gratuito:</strong> o FisgarOne informa o plano, o valor em R$ e a forma de pagamento com pelo menos 30 dias de antecedência.</li>
+<li><strong>Continuidade:</strong> a cobrança só começa se o vendedor aceitar o plano. Sem aceite, a conta é encerrada ao fim dos 90 dias e os dados seguem a cláusula 4.</li>
+<li><strong>Reajuste:</strong> mudança de preço é avisada com 30 dias de antecedência, e o vendedor pode cancelar sem multa antes de ela valer.</li>
+<li><strong>Cancelamento:</strong> a qualquer momento, pelo <a href="mailto:contato@fisgarone.com.br">contato@fisgarone.com.br</a>, sem multa; o valor já pago do período em curso não é devolvido.</li>
+</ul>
+<h2 id="3-obrigações-do-vendedor-e-uso-aceitável">3. Obrigações do vendedor e uso aceitável</h2>
+<p>O vendedor responde pelas informações que cadastra e pelo uso das contas da sua empresa.</p>
+<ul>
+<li>Manter senhas em sigilo, ativar a verificação em duas etapas nas contas de administrador e remover o acesso de quem sai da empresa.</li>
+<li>Usar os dados dos compradores só para atender os pedidos e cumprir obrigações legais, respeitando as regras de cada marketplace e a LGPD.</li>
+<li>Não tentar acessar dados de outros vendedores, burlar limites do sistema, fazer engenharia reversa ou usar o FisgarOne para atividade ilegal.</li>
+<li>Manter certificado digital, dados fiscais e cadastros das lojas corretos e válidos; a responsabilidade fiscal das notas emitidas é do vendedor.</li>
+</ul>
+<h2 id="4-proteção-de-dados">4. Proteção de dados</h2>
+<p>O vendedor é o controlador dos dados dos seus clientes, e o FisgarOne é o operador, que trata esses dados só para prestar o serviço.</p>
+<ul>
+<li><strong>Instruções:</strong> o FisgarOne trata os dados conforme estes Termos, a <a href="/privacidade">Política de Privacidade</a> e as instruções do vendedor, sem usar os dados para fim próprio.</li>
+<li><strong>Transferência internacional:</strong> os dados ficam armazenados nos Estados Unidos. Integram estes Termos as cláusulas-padrão contratuais do Anexo II da <a href="https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-19-de-23-de-agosto-de-2024-58009539">Resolução CD/ANPD nº 19/2024</a>, sem alteração, com o vendedor como exportador e o FisgarOne como importador. Em caso de conflito, prevalecem as cláusulas-padrão.</li>
+<li><strong>Pedidos de titulares:</strong> o FisgarOne ajuda o vendedor e o marketplace a atender pedidos de acesso, correção, exclusão ou cópia em até 15 dias.</li>
+<li><strong>Incidentes:</strong> o vendedor e o marketplace de origem são avisados em até 48 horas depois de confirmado um incidente que afete seus dados.</li>
+<li><strong>Fim do contrato:</strong> todos os dados do vendedor e dos seus compradores são apagados em até 30 dias, exceto as notas fiscais que a lei obriga a guardar; o acesso aos marketplaces é revogado na hora. Antes disso, o vendedor pode pedir a exportação dos seus dados.</li>
+</ul>
+<h2 id="5-disponibilidade-responsabilidade-encerramento-e-foro">5. Disponibilidade, responsabilidade, encerramento e foro</h2>
+<p>O FisgarOne trabalha para manter o sistema no ar, mas depende de serviços de terceiros, como os marketplaces e a Secretaria da Fazenda.</p>
+<ul>
+<li><strong>Manutenções:</strong> feitas preferencialmente fora do horário comercial; paradas planejadas relevantes são avisadas antes.</li>
+<li><strong>Responsabilidade:</strong> o FisgarOne não responde por falhas, mudanças ou bloqueios dos marketplaces, nem por dados cadastrados errado pelo vendedor. A responsabilidade do FisgarOne fica limitada ao valor pago pelo vendedor nos 12 meses anteriores ao fato, exceto nos casos em que a lei não permite limitação.</li>
+<li><strong>Encerramento pelo FisgarOne:</strong> em caso de uso ilegal ou violação grave destes Termos, com aviso ao vendedor.</li>
+<li><strong>Mudanças nos Termos:</strong> avisadas com 30 dias de antecedência.</li>
+<li><strong>Lei e foro:</strong> lei brasileira; foro da comarca de São Paulo/SP.</li>
+<li><strong>Contato:</strong> <a href="mailto:contato@fisgarone.com.br">contato@fisgarone.com.br</a>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Versão</th><th>Data</th><th>Mudança</th></tr></thead><tbody><tr><td>1.0</td><td>25/11/2026</td><td>Primeira versão publicada</td></tr></tbody></table> </main> <footer> <div class="wrap"> <div> <a href="/" aria-label="FisgarOne ERP — início" class="brand"> <svg class="brand-icon" viewBox="0 0 64 64" role="img" aria-hidden="true" width="34" height="34"> <defs> <linearGradient id="rod-ftr" x1="0%" y1="100%" x2="100%" y2="0%"> <stop offset="0%" stop-color="#1e40af"></stop> <stop offset="55%" stop-color="#2563eb"></stop> <stop offset="100%" stop-color="#06b6d4"></stop> </linearGradient> <linearGradient id="hook-ftr" x1="0%" y1="0%" x2="0%" y2="100%"> <stop offset="0%" stop-color="#fbbf24"></stop> <stop offset="100%" stop-color="#f59e0b"></stop> </linearGradient> </defs> <path d="M 8 54 Q 24 8 56 16" fill="none" stroke="url(#rod-ftr)" stroke-width="9" stroke-linecap="round"></path> <path d="M 55 17 Q 50 38 52 48" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"></path> <path d="M 52 48 Q 56 56 49 56 Q 44 56 44 50" fill="none" stroke="url(#hook-ftr)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path> <circle cx="44" cy="50" r="2.2" fill="url(#hook-ftr)"></circle> </svg> <span class="brand-text" style="font-size:20px">
+Fisgar<span class="one">One</span><span class="erp-badge">ERP</span> </span> </a> </div> <div class="col"> <a href="/#pilares">Como funciona</a> <a href="https://calculadora.fisgarone.com.br/">Calculadora grátis</a> <a href="https://erp.fisgarone.com.br/pre-lancamento">Lista de fundadores</a> </div> <div class="col"> <a href="/privacidade">Política de Privacidade</a> <a href="/termos">Termos de Uso</a> <a href="https://wa.me/5511980454396?text=Ol%C3%A1%21%20Vim%20do%20site%20do%20FisgarOne%20ERP%20e%20quero%20saber%20mais." class="zap" target="_blank" rel="noopener">📱 WhatsApp</a> </div> <small>FisgarOne ERP · 4 CNPJs próprios em operação · Feito no Brasil, no chão da operação.</small> <small>FISGAR TECNOLOGIA DIGITAL LTDA · CNPJ 27.380.330/0001-06</small> </div> </footer>  </body></html>
